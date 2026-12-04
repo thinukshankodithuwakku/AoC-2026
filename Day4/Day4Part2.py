@@ -1,5 +1,5 @@
 
-#WARNING: Extremely ineffecient solution
+#WARNING: Extremely inefficient solution
 
 def splitintoblocks(string, n):
     
