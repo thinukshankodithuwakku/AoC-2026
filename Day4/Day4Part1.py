@@ -47,16 +47,7 @@ def find(ins):
     while not check(ins, s):
         s += 1
         
-    blocks = splitintoblocks(ins, s)
-    
-    record = ['?' for i in range(s)]
-    
-    for i in range(0, s):
-        for each in blocks:
-            if each[i] != '?':
-                record[i] = each[i]
-                
-    return len(record)
+    return s
     
 with open("Day4/input.txt", 'r') as f:
     lines = [line.rstrip() for line in f]
