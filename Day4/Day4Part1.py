@@ -22,12 +22,13 @@ def splitintoblocks(string, n):
 def check(ins, s):
     blocks = splitintoblocks(ins,s)
 
-    for i in range(0, len(blocks[0])):
+    for i in range(0, s):
         j = 0
         
         while j < len(blocks) and blocks[j][i] == '?':
             j += 1
-            
+
+        char = '?'
         if j >= len(blocks):
             char = '?'
         else:
