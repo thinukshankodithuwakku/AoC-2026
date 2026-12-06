@@ -13,15 +13,7 @@ def evaluate(ins, disp):
             lhs = ins[0]
             rhs = ins[len(ins) - 1]
 
-            out = ''
-
-            for digit in str(disp):
-                if digit == lhs:
-                    out += rhs
-                else:
-                    out += digit
-
-            return int(out)
+            return int(str(disp).replace(lhs, rhs))
 
 
         elif ins.isnumeric():
