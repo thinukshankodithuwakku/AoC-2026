@@ -1,12 +1,7 @@
 def evaluate(ins, disp):
 
-    acc = ''
 
-    for char in ins:
-        if char != '[' and char != ']':
-            acc += char 
-
-    ins = acc
+    ins = ins.replace('[', '').replace(']', '')
 
     if ins[0].isnumeric():
         if '->' in ins:
